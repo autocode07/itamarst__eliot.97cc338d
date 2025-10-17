@@ -1,0 +1,22 @@
+language: python
+python:
+  - "2.7"
+  - "pypy"
+  - "3.4"
+  - "3.5"
+  - "3.6"
+sudo: false
+matrix:
+  include:
+    - language: python
+      python:
+        - "3.7"
+      dist: xenial
+      sudo: true
+
+install: pip install tox-travis
+
+script: tox
+
+notifications:
+    email: false
