@@ -152,7 +152,7 @@ class TaskLevel(PClass):
 
         @return: L{unicode} representation of the L{TaskLevel}.
         """
-        return "/" + "/".join(map(unicode, self.level))
+        return "/".join(unicode(i) for i in self.level)
 
     def next_sibling(self):
         """
