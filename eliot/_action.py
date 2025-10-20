@@ -904,7 +904,7 @@ def log_call(
 
         # Filter arguments to log, if necessary:
         if include_args is not None:
-            callargs = {k: callargs[k] for k in include_args}
+            pass
 
         with start_action(action_type=action_type, **callargs) as ctx:
             result = wrapped_function(*args, **kwargs)
