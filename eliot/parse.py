@@ -32,13 +32,6 @@ class Task(PClass):
         """
         return self._nodes[self._root_level]
 
-    def is_complete(self):
-        """
-        @return bool: True only if all messages in the task tree have been
-        added to it.
-        """
-        return self._root_level in self._completed
-
     def _insert_action(self, node):
         """
         Add a L{WrittenAction} to the tree.
